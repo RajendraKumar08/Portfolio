@@ -1,26 +1,26 @@
 export const projects = [
   {
-    title: 'Payal Fabrics',
+    title: 'Fabric Commerce Platform',
     period: 'May 2026 – July 2026',
     description:
-      'A full-stack fabric e-commerce platform built from scratch for meter-based fabric shopping with secure checkout, shipment tracking, and admin controls.',
-    tags: ['Next.js', 'TypeScript', 'MongoDB', 'Express', 'Node.js', 'Tailwind CSS', 'Razorpay', 'Shiprocket'],
+      'A custom MERN-based fabric commerce experience built from the ground up for meter-wise shopping, secure checkout, shipment tracking, and admin-led inventory control.',
+    tags: ['MongoDB', 'Express', 'React', 'Node.js', 'Tailwind CSS', 'JWT', 'Razorpay', 'Shiprocket'],
     highlights: [
-      'Developed a full-stack fabric commerce platform tailored for meter-based fabric purchases with cart, checkout, and inventory management.',
-      'Integrated secure authentication with protected routes and session-based user management.',
-      'Implemented Razorpay payment processing and Shiprocket logistics for shipping and tracking.',
+      'Built a complete fabric marketplace tailored for meter-based purchasing, cart workflows, and streamlined product discovery.',
+      'Engineered secure authentication and protected user flows for a polished shopping experience.',
+      'Integrated payment processing and logistics APIs to support checkout, delivery updates, and order tracking.',
     ],
   },
   {
     title: 'Re-check – AI Powered Interview Platform',
     period: 'March 2026 – April 2026',
     description:
-      'A real-time AI interview platform with live conversational interaction, resume analysis, and automated evaluation pipelines.',
-    tags: ['Next.js', 'Node.js', 'MongoDB', 'JWT', 'Tailwind CSS', 'AI APIs'],
+      'A real-time interview platform combining conversational AI, resume-based evaluation, and intelligent interview support for modern hiring workflows.',
+    tags: ['Next.js', 'Node.js', 'MongoDB', 'JWT', 'Tailwind CSS', 'AI APIs', 'Socket.IO'],
     highlights: [
-      'Built a real-time interview backend using Socket.IO and Gemini Live WebSockets for low-latency audio and session handling.',
-      'Implemented secure JWT authentication and protected API routes for user sessions.',
-      'Designed MongoDB models and REST APIs for users, interviews, resumes, transcripts, and code state management.',
+      'Created a low-latency interview experience using Socket.IO and live AI interactions for real-time communication.',
+      'Implemented secure JWT flows and protected APIs for user sessions and evaluation pipelines.',
+      'Designed resilient data models for interviews, resumes, transcripts, and code-state tracking across the product.',
     ],
   },
 ];
